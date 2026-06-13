@@ -31,3 +31,4 @@ Alternative: Drag-and-drop deploy
 Notes
 - The project already includes `netlify.toml` and a `CNAME` file for Git-based deploys.
 - For a real leaderboard or synchronized user accounts, you'll need a backend (Netlify Functions, Supabase, or Firebase).
+# AthleticOS
